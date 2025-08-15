@@ -1,0 +1,37 @@
+/* theme.css */
+:root{
+    --brand-primary:#0f62fe;
+    --brand-dark:#111111;
+    --brand-bg:#ffffff;
+    --surface:#ffffff;
+    --border-color:#e6e6e6;
+    --text:#111111;
+    --muted:#6b7280;
+    --footer-bg:#0a0a0a;
+    --footer-text:#000000;
+    --button-text:#111111;
+    --badge-start:#f5f5f5;
+    --badge-end:#eaeaea;
+    --blockquote-bg:#f9f9f9;
+    --hr-fade:rgba(0,0,0,.12);
+    --radius:16px;
+    --gap:clamp(12px,1.5vw,20px);
+    --maxw:1200px;
+    --shadow:0 6px 24px rgba(0,0,0,.08);
+    --header-bg:rgba(255,255,255,.9);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --brand-bg:#0b0b0c;
+      --surface:#161616;
+      --border-color:rgba(255,255,255,.08);
+      --text:#e5e7eb;
+      --muted:#a3a3a3;
+      --footer-bg:#000000;
+      --footer-text:#eaeaea;
+      --blockquote-bg:rgba(255,255,255,.05);
+      --hr-fade:rgba(255,255,255,.18);
+      --header-bg:rgba(20,20,20,.9);
+    }
+  }
+  
